@@ -1,0 +1,74 @@
+com.example.virasatnamma.app-camera-camera2-1.3.1-0 C:\Users\eshan\.gradle\caches\transforms-3\0c34af9fbdf11cb02a87f556c8c086a6\transformed\camera-camera2-1.3.1\res
+com.example.virasatnamma.app-savedstate-1.2.1-1 C:\Users\eshan\.gradle\caches\transforms-3\0df0b3ee631810706de820f23b3be012\transformed\savedstate-1.2.1\res
+com.example.virasatnamma.app-navigation-runtime-ktx-2.7.6-2 C:\Users\eshan\.gradle\caches\transforms-3\10be25e0718d21a8f546611bbeec86a0\transformed\navigation-runtime-ktx-2.7.6\res
+com.example.virasatnamma.app-navigation-compose-2.7.6-3 C:\Users\eshan\.gradle\caches\transforms-3\18f70975cda55ddddb28ab672c63c953\transformed\navigation-compose-2.7.6\res
+com.example.virasatnamma.app-lifecycle-viewmodel-savedstate-2.7.0-4 C:\Users\eshan\.gradle\caches\transforms-3\200f29c0be3f74e45def7361ec867411\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.virasatnamma.app-ui-unit-release-5 C:\Users\eshan\.gradle\caches\transforms-3\20e60fedd0bdcfe528a68f475ebd7b6c\transformed\ui-unit-release\res
+com.example.virasatnamma.app-lifecycle-process-2.7.0-6 C:\Users\eshan\.gradle\caches\transforms-3\225318138772d9876d4f994ed12f0e11\transformed\lifecycle-process-2.7.0\res
+com.example.virasatnamma.app-ui-geometry-release-7 C:\Users\eshan\.gradle\caches\transforms-3\236225ca851b8fab14d2b6c5c5d06394\transformed\ui-geometry-release\res
+com.example.virasatnamma.app-ui-graphics-release-8 C:\Users\eshan\.gradle\caches\transforms-3\2b9d5225cd390b4a404e56bf57682e3b\transformed\ui-graphics-release\res
+com.example.virasatnamma.app-ui-util-release-9 C:\Users\eshan\.gradle\caches\transforms-3\30ae1d48fdb36f974974d24ac5092a0c\transformed\ui-util-release\res
+com.example.virasatnamma.app-recyclerview-1.3.0-10 C:\Users\eshan\.gradle\caches\transforms-3\323c1abcafe638674cbdbdca50cd0f29\transformed\recyclerview-1.3.0\res
+com.example.virasatnamma.app-media-1.6.0-11 C:\Users\eshan\.gradle\caches\transforms-3\335a49ad8b0af91dbf7a10aaa3390a98\transformed\media-1.6.0\res
+com.example.virasatnamma.app-foundation-release-12 C:\Users\eshan\.gradle\caches\transforms-3\3c1ec10e482642e5e1793faeaba0bb6f\transformed\foundation-release\res
+com.example.virasatnamma.app-emoji2-1.3.0-13 C:\Users\eshan\.gradle\caches\transforms-3\4af5b5c2e6c74cb659d66d07750a95c8\transformed\emoji2-1.3.0\res
+com.example.virasatnamma.app-ui-text-release-14 C:\Users\eshan\.gradle\caches\transforms-3\50fdb0fe5b533bacaea2603e742df842\transformed\ui-text-release\res
+com.example.virasatnamma.app-material-icons-extended-release-15 C:\Users\eshan\.gradle\caches\transforms-3\57f1da19c392ce5a1af4397ab245ca26\transformed\material-icons-extended-release\res
+com.example.virasatnamma.app-runtime-release-16 C:\Users\eshan\.gradle\caches\transforms-3\58a20ccac424b2e5cfc4825b86b854a6\transformed\runtime-release\res
+com.example.virasatnamma.app-core-1.12.0-17 C:\Users\eshan\.gradle\caches\transforms-3\5a9c78d1e7ff75bd8ec23dcc7f8f91fe\transformed\core-1.12.0\res
+com.example.virasatnamma.app-annotation-experimental-1.4.0-18 C:\Users\eshan\.gradle\caches\transforms-3\5c5a1ece9fb80136db0e75ddffd47d24\transformed\annotation-experimental-1.4.0\res
+com.example.virasatnamma.app-navigation-common-ktx-2.7.6-19 C:\Users\eshan\.gradle\caches\transforms-3\5d51e773322c076225dad34be9ccb197\transformed\navigation-common-ktx-2.7.6\res
+com.example.virasatnamma.app-fragment-1.3.6-20 C:\Users\eshan\.gradle\caches\transforms-3\5ea8d4143a45e395d2495b401324a0b7\transformed\fragment-1.3.6\res
+com.example.virasatnamma.app-activity-ktx-1.8.2-21 C:\Users\eshan\.gradle\caches\transforms-3\6196e428349dd29fe6531343b5af25fa\transformed\activity-ktx-1.8.2\res
+com.example.virasatnamma.app-play-services-base-18.1.0-22 C:\Users\eshan\.gradle\caches\transforms-3\62fd7e7431a25383edbdb444f6042d38\transformed\play-services-base-18.1.0\res
+com.example.virasatnamma.app-lifecycle-viewmodel-2.7.0-23 C:\Users\eshan\.gradle\caches\transforms-3\6a66ed337f9391ab9e278f5978b5814c\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.virasatnamma.app-media3-ui-1.2.1-24 C:\Users\eshan\.gradle\caches\transforms-3\6efd894c126cef77b9c31134ed6d4a35\transformed\media3-ui-1.2.1\res
+com.example.virasatnamma.app-savedstate-ktx-1.2.1-25 C:\Users\eshan\.gradle\caches\transforms-3\7001115a56a87257be87952c049be1a5\transformed\savedstate-ktx-1.2.1\res
+com.example.virasatnamma.app-camera-view-1.3.1-26 C:\Users\eshan\.gradle\caches\transforms-3\7822492ffabde749ec985865cddc43b8\transformed\camera-view-1.3.1\res
+com.example.virasatnamma.app-runtime-saveable-release-27 C:\Users\eshan\.gradle\caches\transforms-3\7dd7ba335e7071d7756f0e0bcce18b86\transformed\runtime-saveable-release\res
+com.example.virasatnamma.app-core-ktx-1.12.0-28 C:\Users\eshan\.gradle\caches\transforms-3\873a84950dd8fb175de46ff27ee192d1\transformed\core-ktx-1.12.0\res
+com.example.virasatnamma.app-ui-test-manifest-1.6.1-29 C:\Users\eshan\.gradle\caches\transforms-3\8a733e7d2c618ce70bb9b1e210c9f9df\transformed\ui-test-manifest-1.6.1\res
+com.example.virasatnamma.app-animation-core-release-30 C:\Users\eshan\.gradle\caches\transforms-3\8f0db08eaaceedb093fd6860b96884c5\transformed\animation-core-release\res
+com.example.virasatnamma.app-animation-release-31 C:\Users\eshan\.gradle\caches\transforms-3\8fee62c4120a34f670b7ac14e806de9e\transformed\animation-release\res
+com.example.virasatnamma.app-material-release-32 C:\Users\eshan\.gradle\caches\transforms-3\947474dce303efb9172a0e03307ad449\transformed\material-release\res
+com.example.virasatnamma.app-material3-release-33 C:\Users\eshan\.gradle\caches\transforms-3\986771242020f6545413540c90f304dd\transformed\material3-release\res
+com.example.virasatnamma.app-startup-runtime-1.1.1-34 C:\Users\eshan\.gradle\caches\transforms-3\a1a0c68e0a30ba8ff7a1c30ac4e22447\transformed\startup-runtime-1.1.1\res
+com.example.virasatnamma.app-camera-lifecycle-1.3.1-35 C:\Users\eshan\.gradle\caches\transforms-3\b2dba08e33f00ceaa711ee526d6966e6\transformed\camera-lifecycle-1.3.1\res
+com.example.virasatnamma.app-lifecycle-viewmodel-ktx-2.7.0-36 C:\Users\eshan\.gradle\caches\transforms-3\b4b45201a1b8a42fccaa5dc96f78805d\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.example.virasatnamma.app-camera-core-1.3.1-37 C:\Users\eshan\.gradle\caches\transforms-3\b88f7e7091c104d7ef887cf244742e20\transformed\camera-core-1.3.1\res
+com.example.virasatnamma.app-navigation-common-2.7.6-38 C:\Users\eshan\.gradle\caches\transforms-3\b8ee60d8876dac5af728c2d5fe07afa9\transformed\navigation-common-2.7.6\res
+com.example.virasatnamma.app-emoji2-views-helper-1.3.0-39 C:\Users\eshan\.gradle\caches\transforms-3\bc4bf68ebbe78d9fb9e4b4f84e0f8378\transformed\emoji2-views-helper-1.3.0\res
+com.example.virasatnamma.app-profileinstaller-1.3.1-40 C:\Users\eshan\.gradle\caches\transforms-3\be7eb07de349b6fa7ffccae3c83bfe1c\transformed\profileinstaller-1.3.1\res
+com.example.virasatnamma.app-appcompat-resources-1.6.1-41 C:\Users\eshan\.gradle\caches\transforms-3\c07b885bf5ad982b3a068700bf51fc60\transformed\appcompat-resources-1.6.1\res
+com.example.virasatnamma.app-coil-base-2.5.0-42 C:\Users\eshan\.gradle\caches\transforms-3\c109bea9c6c6c66d873bf98231613808\transformed\coil-base-2.5.0\res
+com.example.virasatnamma.app-material-ripple-release-43 C:\Users\eshan\.gradle\caches\transforms-3\c45755655b8f1e4670c3b60f6acd48ea\transformed\material-ripple-release\res
+com.example.virasatnamma.app-activity-1.8.2-44 C:\Users\eshan\.gradle\caches\transforms-3\cc9558dcf23b19999b9a23f474c98de6\transformed\activity-1.8.2\res
+com.example.virasatnamma.app-firebase-common-20.4.2-45 C:\Users\eshan\.gradle\caches\transforms-3\cd6184d69c622a58fc817ffbbd66b6c5\transformed\firebase-common-20.4.2\res
+com.example.virasatnamma.app-lifecycle-runtime-ktx-2.7.0-46 C:\Users\eshan\.gradle\caches\transforms-3\d33aaac576ad9ba0df361bd21b7593bf\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.example.virasatnamma.app-lifecycle-runtime-2.7.0-47 C:\Users\eshan\.gradle\caches\transforms-3\d49901a35807e9cbb85153d87b584b6a\transformed\lifecycle-runtime-2.7.0\res
+com.example.virasatnamma.app-ui-release-48 C:\Users\eshan\.gradle\caches\transforms-3\d6e2fbec1b0dfe27e421c52507bfee97\transformed\ui-release\res
+com.example.virasatnamma.app-customview-poolingcontainer-1.0.0-49 C:\Users\eshan\.gradle\caches\transforms-3\d90a0ed009e350735d457d3649f8fde7\transformed\customview-poolingcontainer-1.0.0\res
+com.example.virasatnamma.app-ui-tooling-data-release-50 C:\Users\eshan\.gradle\caches\transforms-3\e0bcac1bf70c0df4708f303d21baf454\transformed\ui-tooling-data-release\res
+com.example.virasatnamma.app-play-services-basement-18.1.0-51 C:\Users\eshan\.gradle\caches\transforms-3\e3a2f82169ab451b35d6e18515e1d14f\transformed\play-services-basement-18.1.0\res
+com.example.virasatnamma.app-appcompat-1.6.1-52 C:\Users\eshan\.gradle\caches\transforms-3\e8dccf5bf0f86d8d83c17fef95d2c186\transformed\appcompat-1.6.1\res
+com.example.virasatnamma.app-navigation-runtime-2.7.6-53 C:\Users\eshan\.gradle\caches\transforms-3\eda9278a916dd5198eff45b99816d232\transformed\navigation-runtime-2.7.6\res
+com.example.virasatnamma.app-lifecycle-livedata-core-2.7.0-54 C:\Users\eshan\.gradle\caches\transforms-3\ef21fbbd8a6a1025c5532bc76db99ee6\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.virasatnamma.app-activity-compose-1.8.2-55 C:\Users\eshan\.gradle\caches\transforms-3\f144da5a2db04c27cf1cc8811d369bf0\transformed\activity-compose-1.8.2\res
+com.example.virasatnamma.app-ui-tooling-release-56 C:\Users\eshan\.gradle\caches\transforms-3\f438b81efb51a43ba0cef4c51421439c\transformed\ui-tooling-release\res
+com.example.virasatnamma.app-ui-tooling-preview-release-57 C:\Users\eshan\.gradle\caches\transforms-3\f4aa30035eee4375bd5aea2b3717bcff\transformed\ui-tooling-preview-release\res
+com.example.virasatnamma.app-material-icons-core-release-58 C:\Users\eshan\.gradle\caches\transforms-3\f8bc3ccf016c981e2968bdcd27f1dfc7\transformed\material-icons-core-release\res
+com.example.virasatnamma.app-lifecycle-runtime-compose-2.7.0-59 C:\Users\eshan\.gradle\caches\transforms-3\f8cb302e029dc521fa6bc0d4382abb22\transformed\lifecycle-runtime-compose-2.7.0\res
+com.example.virasatnamma.app-lifecycle-viewmodel-compose-2.7.0-60 C:\Users\eshan\.gradle\caches\transforms-3\f959a1865b4c07fbcf58e53e6a8aeda8\transformed\lifecycle-viewmodel-compose-2.7.0\res
+com.example.virasatnamma.app-lifecycle-livedata-2.7.0-61 C:\Users\eshan\.gradle\caches\transforms-3\f969b28a47286073a2a30705234120b7\transformed\lifecycle-livedata-2.7.0\res
+com.example.virasatnamma.app-media3-exoplayer-1.2.1-62 C:\Users\eshan\.gradle\caches\transforms-3\f96b51f39a04630c14cfd3fba3cd5995\transformed\media3-exoplayer-1.2.1\res
+com.example.virasatnamma.app-camera-video-1.3.1-63 C:\Users\eshan\.gradle\caches\transforms-3\fbea72194d3597abcc2a411dd928fcb7\transformed\camera-video-1.3.1\res
+com.example.virasatnamma.app-core-runtime-2.2.0-64 C:\Users\eshan\.gradle\caches\transforms-3\fc5ff6897b8b024646b79055d74c6add\transformed\core-runtime-2.2.0\res
+com.example.virasatnamma.app-foundation-layout-release-65 C:\Users\eshan\.gradle\caches\transforms-3\fc9f05b646a7583438f37ebc28f58bc5\transformed\foundation-layout-release\res
+com.example.virasatnamma.app-lifecycle-livedata-core-ktx-2.7.0-66 C:\Users\eshan\.gradle\caches\transforms-3\fd818aabd32ea95c9a4df255544971a4\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.example.virasatnamma.app-res-67 C:\project MM\VirasakNammaGuide\VirasakNammaGuide\app\build\generated\res\processDebugGoogleServices
+com.example.virasatnamma.app-resValues-68 C:\project MM\VirasakNammaGuide\VirasakNammaGuide\app\build\generated\res\resValues\debug
+com.example.virasatnamma.app-packageDebugResources-69 C:\project MM\VirasakNammaGuide\VirasakNammaGuide\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.virasatnamma.app-packageDebugResources-70 C:\project MM\VirasakNammaGuide\VirasakNammaGuide\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.virasatnamma.app-merged_res-71 C:\project MM\VirasakNammaGuide\VirasakNammaGuide\app\build\intermediates\merged_res\debug
+com.example.virasatnamma.app-debug-72 C:\project MM\VirasakNammaGuide\VirasakNammaGuide\app\src\debug\res
+com.example.virasatnamma.app-main-73 C:\project MM\VirasakNammaGuide\VirasakNammaGuide\app\src\main\res

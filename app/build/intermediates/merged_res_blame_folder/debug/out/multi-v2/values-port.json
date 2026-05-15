@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.virasatnamma.app-mergeDebugResources-70:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\eshan\\.gradle\\caches\\transforms-3\\e8dccf5bf0f86d8d83c17fef95d2c186\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ವಿರಾಸತ್ - ನಮ್ಮ ಗೈಡ್</string>
+    <string name="home">ಮನೆ</string>
+    <string name="explore">ಅನ್ವೇಷಿಸಿ</string>
+    <string name="scanner">QR ಸ್ಕ್ಯಾನರ್</string>
+    <string name="passport">ಪ್ರಯಾಣ ಪಾಸ್ಪೋರ್ಟ್</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="history">ಇತಿಹಾಸ</string>
+    <string name="architecture">ವಾಸ್ತುಶಿಲ್ಪ</string>
+    <string name="legends">ಐತಿಹ್ಯಗಳು</string>
+    <string name="location">ಸ್ಥಳ</string>
+    <string name="cultural_importance">ಸಾಂಸ್ಕೃತಿಕ ಮಹತ್ವ</string>
+    <string name="audio_guide">ಆಡಿಯೋ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="play">ಪ್ಲೇ</string>
+    <string name="pause">ವಿರಾಮ</string>
+    <string name="stop">ನಿಲ್ಲಿಸಿ</string>
+    <string name="check_in">ಚೆಕ್ ಇನ್</string>
+    <string name="check_in_success">ಚೆಕ್-ಇನ್ ಯಶಸ್ವಿ!</string>
+    <string name="visit_passport">ನನ್ನ ಪ್ರಯಾಣ ಪಾಸ್ಪೋರ್ಟ್</string>
+    <string name="visited_sites">ಭೇಟಿ ನೀಡಿದ ಸ್ಥಳಗಳು</string>
+    <string name="visited_on">ಭೇಟಿ ನೀಡಿದ ದಿನಾಂಕ</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="about">ಬಗ್ಗೆ</string>
+    <string name="developer">ಡೆವಲಪರ್</string>
+    <string name="prepared_by">ಸಂಜನಾ ಎಸ್ ದೊಡ್ಡವಾಡ ಅವರಿಂದ ತಯಾರಿಸಲಾಗಿದೆ</string>
+    <string name="scan_instruction">ಪಾರಂಪರಿಕ QR ಕೋಡ್‌ನಲ್ಲಿ ಕ್ಯಾಮೆರಾ ಗುರಿ ಮಾಡಿ</string>
+    <string name="grant_permission">ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ನೀಡಿ</string>
+    <string name="retry">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="empty_passport">ನಿಮ್ಮ ಪಾಸ್ಪೋರ್ಟ್ ಖಾಲಿ ಇದೆ. ಸ್ಟ್ಯಾಂಪ್ ಸಂಗ್ರಹಿಸಲು ಸ್ಥಳಗಳಿಗೆ ಭೇಟಿ ನೀಡಿ!</string>
+    <string name="karnataka_heritage">ಕರ್ನಾಟಕ ಪರಂಪರೆ</string>
+    <string name="app_tagline">ಕರ್ನಾಟಕದ ಪರಂಪರೆಯನ್ನು ಅನ್ವೇಷಿಸಿ</string>
+</resources>
