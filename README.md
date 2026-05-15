@@ -2,7 +2,7 @@
 
 > A Heritage Tourism Android App for Karnataka
 
-**Prepared By: Sanjana S Dodawad**
+**Prepared By: Eshanya MN**
 
 ---
 
@@ -146,4 +146,4 @@ Generate QR codes with these values using any free QR generator (e.g., qr-code-g
 
 ---
 
-*© 2024 Sanjana S Dodawad — Virasat-Namma Guide*
+*© 2026 Eshanya MN — Virasat-Namma Guide*
